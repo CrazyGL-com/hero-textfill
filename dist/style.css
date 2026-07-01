@@ -1,0 +1,4 @@
+crazygl-hero[data-crazygl="textfill"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="textfill"] .crazygl-tfl-wrap { position: relative; line-height: 1; letter-spacing: -0.04em; text-align: center; }
+crazygl-hero[data-crazygl="textfill"] .crazygl-tfl-stroke { color: transparent; }
+crazygl-hero[data-crazygl="textfill"] .crazygl-tfl-fill { position: absolute; inset: 0; clip-path: inset(100% 0 0 0); will-change: clip-path; }

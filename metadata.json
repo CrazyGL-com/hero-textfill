@@ -1,0 +1,161 @@
+{
+	"name": "Text Fill",
+	"slug": "textfill",
+	"version": 1,
+	"description": "Headline that fills bottom-up with a progress colour \u2014 like a loading bar disguised as type. The fill loops 0 \u2192 100% on a configurable cycle.",
+	"dependencies": [],
+	"authorName": "@ybouane",
+	"authorUrl": "https://x.com/ybouane",
+	"tags": [
+		"fill",
+		"progress",
+		"typography"
+	],
+	"category": "Typography",
+	"featured": false,
+	"dateCreated": 1781222400000,
+	"poster": "/images/heroes/textfill.png",
+	"install": {
+		"package": "@crazygl/hero-textfill"
+	},
+	"config": {
+		"managedWidth": true,
+		"innerWidth": 1200,
+		"managedHeight": true,
+		"defaultHeight": 720,
+		"styleInheritance": "none",
+		"usesCanvas": false,
+		"usesWebGL": false,
+		"usesThree": false,
+		"pointerTracking": false,
+		"resizeTracking": true,
+		"scrollTracking": false,
+		"supportsImages": false,
+		"supportsTransparency": true,
+		"interactive": false,
+		"supportsFontCustomization": true,
+		"interactivityModes": [
+			"none"
+		],
+		"interactivity": "none"
+	},
+	"customizer": {
+		"sections": [
+			{
+				"label": "Content",
+				"fields": [
+					{
+						"id": "heading",
+						"label": "Heading",
+						"type": "text",
+						"default": "LOADING"
+					}
+				]
+			},
+			{
+				"label": "Fill",
+				"fields": [
+					{
+						"id": "cycleSec",
+						"label": "Fill cycle (s)",
+						"type": "slider",
+						"default": 3.4,
+						"min": 0.6,
+						"max": 12,
+						"step": 0.1,
+						"unit": "s"
+					},
+					{
+						"id": "holdAtFullSec",
+						"label": "Hold at full (s)",
+						"type": "slider",
+						"default": 0.8,
+						"min": 0,
+						"max": 5,
+						"step": 0.1,
+						"unit": "s",
+						"showWhen": {
+							"loopAnimation": true
+						}
+					},
+					{
+						"id": "loopAnimation",
+						"label": "Loop animation",
+						"type": "toggle",
+						"default": true,
+						"description": "Loop on: fill repeats 0 \u2192 100 \u2192 hold \u2192 0 forever. Loop off: fill once and hold at 100."
+					}
+				]
+			},
+			{
+				"label": "Colours",
+				"fields": [
+					{
+						"id": "outlineColor",
+						"label": "Outline colour",
+						"type": "color",
+						"default": "#3a3f4a"
+					},
+					{
+						"id": "fillColor",
+						"label": "Fill colour",
+						"type": "color",
+						"default": "#5b8def"
+					},
+					{
+						"id": "fontSize",
+						"label": "Font size",
+						"type": "slider",
+						"default": 200,
+						"min": 32,
+						"max": 360,
+						"step": 1,
+						"unit": "px"
+					},
+					{
+						"id": "strokeWidth",
+						"label": "Stroke width (px)",
+						"type": "slider",
+						"default": 1.5,
+						"min": 0.5,
+						"max": 4,
+						"step": 0.1,
+						"unit": "px"
+					},
+					{
+						"id": "headingFontFamily",
+						"label": "Font",
+						"type": "font",
+						"default": "Inter"
+					},
+					{
+						"id": "headingFontWeight",
+						"label": "Weight",
+						"type": "slider",
+						"default": 900,
+						"min": 100,
+						"max": 900,
+						"step": 100
+					}
+				]
+			},
+			{
+				"label": "Backdrop",
+				"fields": [
+					{
+						"id": "transparentBackground",
+						"label": "Transparent background",
+						"type": "toggle",
+						"default": false
+					},
+					{
+						"id": "bgColor",
+						"label": "Background",
+						"type": "color",
+						"default": "#0a0c14"
+					}
+				]
+			}
+		]
+	}
+}
